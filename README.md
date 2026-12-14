@@ -12,11 +12,13 @@ I'm an AI engineer from Bengaluru 🇮🇳. I build agentic AI systems, RAG pipe
 
 ## Projects
 
-- [Competitive Intelligence Agent](https://github.com/Gauthamgauth/REPO): an autonomous AI agent that tracks competitors and turns what it finds into actionable insights.
-- [Incident Intelligence](https://github.com/Gauthamgauth/REPO): LLM-powered incident analysis that surfaces root causes and speeds up resolution.
-- [Qwen3-4B Fine-Tuning](https://github.com/Gauthamgauth/REPO): Qwen3 4B fine-tuned with LoRA/QLoRA for a domain-specific task.
-- [LLM Release Gating](https://github.com/Gauthamgauth/REPO): an eval pipeline that decides whether an LLM release is safe to ship.
-- [RAG System](https://github.com/Gauthamgauth/REPO): a retrieval-augmented generation pipeline with vector search over custom documents.
+- [Autonomous Competitive Intelligence Agent](https://github.com/Gauthamgauth/Autonomous-multi-agent): a multi-agent system that tracks competitors on its own and turns what it finds into actionable insights.
+- [AI Incident Intelligence](https://github.com/Gauthamgauth/AI-Incident-Intelligence): LLM-powered incident analysis that surfaces root causes and speeds up resolution.
+- [LLM Incident Triage Fine-Tune](https://github.com/Gauthamgauth/LLM-incident-triage-Fine-tune): Qwen3 4B fine-tuned with LoRA/QLoRA to triage production incidents.
+- [Clearance RAG](https://github.com/Gauthamgauth/Clearance-RAG-): a permission-aware RAG assistant that only answers from documents the user is allowed to see.
+- LLM Release Gating: an eval pipeline that decides whether an LLM release is safe to ship.
+
+More at [github.com/Gauthamgauth](https://github.com/Gauthamgauth?tab=repositories).
 
 More at [github.com/Gauthamgauth](https://github.com/Gauthamgauth?tab=repositories).
 
