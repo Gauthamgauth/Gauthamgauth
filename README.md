@@ -20,8 +20,6 @@ I'm an AI engineer from Bengaluru 🇮🇳. I build agentic AI systems, RAG pipe
 
 More at [github.com/Gauthamgauth](https://github.com/Gauthamgauth?tab=repositories).
 
-More at [github.com/Gauthamgauth](https://github.com/Gauthamgauth?tab=repositories).
-
 ---
 
 ## 🛠️ Technology Ecosystem
