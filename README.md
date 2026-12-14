@@ -16,8 +16,7 @@ I'm an AI engineer from Bengaluru 🇮🇳. I build agentic AI systems, RAG pipe
 - [AI Incident Intelligence](https://github.com/Gauthamgauth/AI-Incident-Intelligence): LLM-powered incident analysis that surfaces root causes and speeds up resolution.
 - [LLM Incident Triage Fine-Tune](https://github.com/Gauthamgauth/LLM-incident-triage-Fine-tune): Qwen3 4B fine-tuned with LoRA/QLoRA to triage production incidents.
 - [Clearance RAG](https://github.com/Gauthamgauth/Clearance-RAG-): a permission-aware RAG assistant that only answers from documents the user is allowed to see.
-- LLM Release Gating: an eval pipeline that decides whether an LLM release is safe to ship.
-
+- 
 More at [github.com/Gauthamgauth](https://github.com/Gauthamgauth?tab=repositories).
 
 ---
