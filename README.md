@@ -6,8 +6,11 @@
 
 I'm an AI engineer from Bengaluru 🇮🇳. I build agentic AI systems, RAG pipelines and evals that check whether an LLM is ready to ship.
 
+🌐 [gowthamkrishna24.netlify.app](https://gowthamkrishna24.netlify.app/)
+
 </div>
 
+---
 ---
 
 ## Projects
