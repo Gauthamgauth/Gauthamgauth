@@ -8,7 +8,7 @@ I'm an AI engineer from Bengaluru 🇮🇳. I build agentic AI systems, RAG pipe
 
 🌐 Portfolio: [gowthamkrishna24.netlify.app](https://gowthamkrishna24.netlify.app/)
 
-📚 MachaHere: [Jobs, study notes and interview prep for AI engineers](https://claude.ai/artifact/NY5fYeh7uur1828K9KBEvR)
+📚 MachaHere: [Jobs, study notes and interview prep for AI engineers][(https://claude.ai/artifact/NY5fYeh7uur1828K9KBEvR)](https://gauthamgauth.github.io/MachaHere/)
 
 </div>
 
